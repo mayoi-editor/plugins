@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "name": "git-graph",
+    "description": "Explore Git history, compare revisions, and act on commits and refs.",
+    "author": "touxing",
+    "repository": "https://github.com/touxing/mayoi-git-graph",
+    "tags": [
+      "git",
+      "source-control",
+      "history"
+    ]
+  }
+]
